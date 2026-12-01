@@ -1,0 +1,194 @@
+:root {
+  color-scheme: light;
+  font-synthesis: none;
+}
+
+main.min-h-screen {
+  background: linear-gradient(160deg, #f8fcf9 0%, #edf7f1 52%, #f5f8f6 100%) !important;
+  color: #18352f !important;
+}
+
+main > header {
+  position: relative;
+  min-height: 250px;
+  padding: 54px 16px 76px !important;
+  border-color: #cfe4d8 !important;
+  background:
+    radial-gradient(ellipse at 18% 20%, rgba(251, 176, 150, .48), transparent 34%),
+    radial-gradient(ellipse at 83% 18%, rgba(118, 196, 219, .38), transparent 34%),
+    linear-gradient(130deg, #daf2e3 0%, #e8f5ed 48%, #e2f0f3 100%) !important;
+}
+
+main > header > div:first-child {
+  opacity: .18 !important;
+}
+
+main > header > svg {
+  display: none;
+}
+
+main > header::after {
+  position: absolute;
+  bottom: -76px;
+  left: 50%;
+  width: min(560px, 88vw);
+  height: 245px;
+  content: "";
+  transform: translateX(-50%);
+  background: url("./assets/dualsense-silhouette.svg") center / contain no-repeat;
+  opacity: .48;
+  pointer-events: none;
+}
+
+main > header > p,
+main > header > h1 {
+  position: relative;
+  z-index: 1;
+}
+
+main > header > p:first-of-type {
+  color: #287c68 !important;
+  letter-spacing: .16em !important;
+}
+
+main > header > h1 {
+  color: #173c34 !important;
+  letter-spacing: 0 !important;
+}
+
+main > header > p:last-of-type {
+  color: #456a61 !important;
+}
+
+main > section nav button {
+  min-height: 42px;
+  border-color: #d3e4db !important;
+  background: #fff !important;
+  color: #365b51 !important;
+  box-shadow: 0 3px 12px rgba(35, 83, 66, .07) !important;
+}
+
+main > section nav button[class*="from-[#246bfd]"] {
+  border-color: transparent !important;
+  background: linear-gradient(105deg, #148a79, #49a985 52%, #e88469) !important;
+  color: #fff !important;
+}
+
+main > section article {
+  border-color: #d4e5dc !important;
+  background: linear-gradient(150deg, #fff 0%, #f9fcfa 68%, #edf7f2 100%) !important;
+  box-shadow: 0 10px 24px rgba(34, 73, 60, .09) !important;
+}
+
+main > section article > div:first-child {
+  background: linear-gradient(125deg, #8bd1bb, #9dcfe0 55%, #f0ad91) !important;
+}
+
+main > section article h2 {
+  color: #24463d !important;
+}
+
+main > section article p {
+  color: #16836a !important;
+}
+
+main > div:last-child button {
+  min-height: 46px;
+  border-color: #d5e5dc !important;
+  background: #fff !important;
+  color: #285348 !important;
+  box-shadow: 0 8px 22px rgba(31, 68, 56, .15) !important;
+}
+
+main > div:last-child button:last-child {
+  border-color: transparent !important;
+  background: linear-gradient(105deg, #168977, #53ae8c 56%, #e9866b) !important;
+  color: #fff !important;
+}
+
+@media (max-width: 520px) {
+  main > header {
+    min-height: 224px;
+    padding: 42px 12px 64px !important;
+  }
+
+  main > header::after {
+    bottom: -86px;
+    width: 94vw;
+    height: 210px;
+  }
+
+  main > section {
+    padding-right: 12px !important;
+    padding-left: 12px !important;
+  }
+
+  main > section nav {
+    margin-right: -4px;
+    margin-left: -4px;
+  }
+
+  main > div:last-child {
+    right: 12px !important;
+    bottom: max(12px, env(safe-area-inset-bottom)) !important;
+    left: 12px;
+    justify-content: flex-end;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  main > section article {
+    animation: menu-arrive .45s both;
+  }
+
+  main > section article:nth-child(2n) {
+    animation-delay: 50ms;
+  }
+
+  @keyframes menu-arrive {
+    from { opacity: 0; transform: translateY(8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}
+
+#root main.min-h-screen {
+  background: linear-gradient(160deg, #f8fcf9 0%, #edf7f1 52%, #f5f8f6 100%) !important;
+  color: #18352f !important;
+}
+
+#root main > header {
+  background:
+    radial-gradient(ellipse at 18% 20%, rgba(251, 176, 150, .48), transparent 34%),
+    radial-gradient(ellipse at 83% 18%, rgba(118, 196, 219, .38), transparent 34%),
+    linear-gradient(130deg, #daf2e3 0%, #e8f5ed 48%, #e2f0f3 100%) !important;
+}
+
+#root main > header > p:first-of-type { color: #287c68 !important; }
+#root main > header > h1 { color: #173c34 !important; }
+#root main > header > p:last-of-type { color: #456a61 !important; }
+#root main > section nav button { background: #fff !important; color: #365b51 !important; }
+#root main > section nav button[class*="from-[#246bfd]"] {
+  background: linear-gradient(105deg, #148a79, #49a985 52%, #e88469) !important;
+  color: #fff !important;
+}
+#root main > section article {
+  background: linear-gradient(150deg, #fff 0%, #f9fcfa 68%, #edf7f2 100%) !important;
+}
+#root main > section article > div:first-child {
+  background: linear-gradient(125deg, #a4ddc8, #b8deeb 55%, #f4c2ae) !important;
+}
+#root main > section article > div:first-child > div {
+  background: rgba(255, 255, 255, .62) !important;
+  color: #285348 !important;
+}
+#root main > section article h2 { color: #24463d !important; }
+#root main > section article p { color: #16836a !important; }
+#root main > div:last-child button { background: #fff !important; color: #285348 !important; }
+#root main > div:last-child button:last-child {
+  background: linear-gradient(105deg, #168977, #53ae8c 56%, #e9866b) !important;
+  color: #fff !important;
+}
+
+@media (max-width: 520px) {
+  #root main > section { padding-right: 12px !important; padding-left: 12px !important; }
+}

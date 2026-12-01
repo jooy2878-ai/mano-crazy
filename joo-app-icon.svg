@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#103d37"/>
+  <path d="M146 163h220c30 0 51 20 62 53l37 112c12 36-18 61-49 40l-87-59H183l-87 59c-31 21-61-4-49-40l37-112c11-33 32-53 62-53Z" fill="none" stroke="#f4fbf7" stroke-linecap="round" stroke-linejoin="round" stroke-width="24"/>
+  <path d="M153 229v73m-36-36h72" stroke="#53c4a6" stroke-linecap="round" stroke-width="24"/>
+  <circle cx="354" cy="239" r="15" fill="#f4fbf7"/>
+  <circle cx="390" cy="276" r="15" fill="#53c4a6"/>
+  <text x="256" y="377" fill="#fff" font-family="Arial,sans-serif" font-size="68" font-weight="800" letter-spacing="8" text-anchor="middle">JOO</text>
+</svg>
